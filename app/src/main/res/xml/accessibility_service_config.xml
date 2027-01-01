@@ -4,4 +4,6 @@
     android:accessibilityEventTypes="typeWindowStateChanged"
     android:accessibilityFeedbackType="feedbackGeneric"
     android:canPerformGestures="true"
-    android:description="@string/app_name" />
+    android:description="GD AI Learner" />
+
+<!-- "READY FOR BRISKET" ~ George Cooper -->
